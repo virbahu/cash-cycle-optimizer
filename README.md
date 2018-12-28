@@ -1,0 +1,10 @@
+# Cash Cycle Optimizer
+
+Cash to cash cycle optimization supply chain finance
+
+## Quick Start
+pip install -r requirements.txt
+python main.py
+
+---
+Virbahu Jain - open-source supply chain research
